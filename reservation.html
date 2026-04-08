@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>예약 안내 | 블루 스테이</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo"><span class="logo-wave">~</span><div class="logo-group"><span class="logo-name">BLUE STAY</span><span class="logo-sub">Haeundae Boutique Hotel</span></div></a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">홈</a></li>
+                <li><a href="rooms.html">객실</a></li>
+                <li><a href="facilities.html">부대시설</a></li>
+                <li><a href="gallery.html">갤러리</a></li>
+                <li><a href="reservation.html" class="active">예약</a></li>
+            </ul>
+            <a href="reservation.html" class="btn-nav">예약하기</a>
+            <button class="hamburger" id="hamburger" aria-label="메뉴"><span></span><span></span><span></span></button>
+        </div>
+    </nav>
+
+    <section class="page-hero">
+        <div class="page-hero-ov"></div>
+        <img src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=1600&q=80" alt="예약" class="page-hero-bg">
+        <div class="page-hero-txt">
+            <span class="tag light">Reservation</span>
+            <h1>예약 안내</h1>
+            <p>블루 스테이에서의 하루를 예약하세요</p>
+        </div>
+    </section>
+
+    <!-- Price Table -->
+    <section class="section">
+        <div class="container">
+            <div class="section-head center">
+                <span class="tag">Room Rates</span>
+                <h2>객실 요금 안내</h2>
+                <p>조식 포함 / 세금 포함 가격</p>
+            </div>
+            <div class="price-table-wrap">
+                <table class="price-table">
+                    <thead>
+                        <tr>
+                            <th>객실 타입</th>
+                            <th>면적</th>
+                            <th>비수기</th>
+                            <th>성수기</th>
+                            <th>특가 기간</th>
+                            <th></th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>스탠다드 오션뷰</strong><br><span class="td-sub">킹 베드 1 / 기준 2인</span></td>
+                            <td>28m&sup2;</td>
+                            <td>180,000원</td>
+                            <td>250,000원</td>
+                            <td>150,000원</td>
+                            <td><a href="#form" class="btn-sm">예약</a></td>
+                        </tr>
+                        <tr class="popular-row">
+                            <td><strong>디럭스 오션뷰</strong> <span class="pop-badge">BEST</span><br><span class="td-sub">킹 베드 1 + 욕조 / 기준 2인</span></td>
+                            <td>42m&sup2;</td>
+                            <td>280,000원</td>
+                            <td>380,000원</td>
+                            <td>240,000원</td>
+                            <td><a href="#form" class="btn-sm">예약</a></td>
+                        </tr>
+                        <tr>
+                            <td><strong>블루 스위트</strong><br><span class="td-sub">킹 베드 + 거실 + 테라스 / 기준 2인</span></td>
+                            <td>65m&sup2;</td>
+                            <td>450,000원</td>
+                            <td>600,000원</td>
+                            <td>390,000원</td>
+                            <td><a href="#form" class="btn-sm">예약</a></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="price-notes">
+                <p>* 성수기: 7~8월, 12월 말 ~ 1월 초 / 특가: 비수기 주중 (일~목)</p>
+                <p>* 인원 추가: 1인당 30,000원 (조식 포함) / 반려동물 동반: 1박 30,000원</p>
+                <p>* 모든 요금은 조식 및 세금 포함 가격입니다.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reservation Form -->
+    <section class="section bg-sky-light" id="form">
+        <div class="container narrow">
+            <div class="section-head center">
+                <span class="tag">Book Now</span>
+                <h2>온라인 예약</h2>
+                <p>아래 양식을 작성해주시면 확인 후 연락드리겠습니다.</p>
+            </div>
+            <form class="bs-form" id="reservationForm">
+                <div class="form-row">
+                    <div class="fg">
+                        <label for="name">성함 <span class="req">*</span></label>
+                        <input type="text" id="name" placeholder="홍길동" required>
+                    </div>
+                    <div class="fg">
+                        <label for="phone">연락처 <span class="req">*</span></label>
+                        <input type="tel" id="phone" placeholder="010-0000-0000" required>
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="fg">
+                        <label for="checkin">체크인 <span class="req">*</span></label>
+                        <input type="date" id="checkin" required>
+                    </div>
+                    <div class="fg">
+                        <label for="checkout">체크아웃 <span class="req">*</span></label>
+                        <input type="date" id="checkout" required>
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="fg">
+                        <label for="room">객실 타입 <span class="req">*</span></label>
+                        <select id="room" required>
+                            <option value="">객실 선택</option>
+                            <option value="standard">스탠다드 오션뷰 (180,000원~)</option>
+                            <option value="deluxe">디럭스 오션뷰 (280,000원~)</option>
+                            <option value="suite">블루 스위트 (450,000원~)</option>
+                        </select>
+                    </div>
+                    <div class="fg">
+                        <label for="guests">인원 <span class="req">*</span></label>
+                        <select id="guests" required>
+                            <option value="">인원 선택</option>
+                            <option value="1">성인 1명</option>
+                            <option value="2">성인 2명</option>
+                            <option value="3">성인 2명 + 아동 1명</option>
+                            <option value="4">성인 2명 + 아동 2명</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="fg">
+                        <label for="pet">반려동물 동반</label>
+                        <select id="pet">
+                            <option value="no">동반하지 않음</option>
+                            <option value="yes">반려동물 동반 (+30,000원/박)</option>
+                        </select>
+                    </div>
+                    <div class="fg">
+                        <label for="email">이메일</label>
+                        <input type="email" id="email" placeholder="example@email.com">
+                    </div>
+                </div>
+                <div class="fg">
+                    <label for="requests">특별 요청사항</label>
+                    <textarea id="requests" rows="3" placeholder="기념일, 얼리 체크인, 알레르기 등"></textarea>
+                </div>
+                <div class="fg check-group">
+                    <label class="ck-label">
+                        <input type="checkbox" required>
+                        <span>개인정보 수집 및 이용에 동의합니다 <span class="req">*</span></span>
+                    </label>
+                </div>
+                <button type="submit" class="btn btn-primary btn-full">예약 신청하기</button>
+                <p class="form-note">* 예약 신청 후 24시간 내 확인 연락을 드립니다.<br>* 실시간 예약이 아니며, 확정 시 결제 링크가 발송됩니다.</p>
+            </form>
+        </div>
+    </section>
+
+    <!-- Location -->
+    <section class="section">
+        <div class="container">
+            <div class="section-head center">
+                <span class="tag">Location</span>
+                <h2>오시는 길</h2>
+            </div>
+            <div class="location-grid">
+                <div class="loc-map">
+                    <img src="https://images.unsplash.com/photo-1524661135-423995f22d0b?w=800&q=80" alt="위치">
+                    <div class="loc-overlay">
+                        <div class="loc-pin">&#9679;</div>
+                        <p>부산광역시 해운대구<br>해운대해변로 298</p>
+                        <span>해운대역 3번 출구 도보 10분</span>
+                    </div>
+                </div>
+                <div class="loc-info">
+                    <div class="loc-card">
+                        <h4>주소</h4>
+                        <p>부산광역시 해운대구 해운대해변로 298<br>블루 스테이</p>
+                    </div>
+                    <div class="loc-card">
+                        <h4>교통</h4>
+                        <div class="transport-list">
+                            <div class="tl-item"><span class="tl-badge metro">2호선</span><span>해운대역 3번 출구 도보 10분</span></div>
+                            <div class="tl-item"><span class="tl-badge bus">버스</span><span>해운대해수욕장 정류장 하차</span></div>
+                            <div class="tl-item"><span class="tl-badge car">차량</span><span>해운대IC에서 15분 / 발렛 가능</span></div>
+                            <div class="tl-item"><span class="tl-badge air">공항</span><span>김해국제공항에서 택시 40분</span></div>
+                        </div>
+                    </div>
+                    <div class="loc-card">
+                        <h4>연락처</h4>
+                        <p class="loc-phone">051-888-7777</p>
+                        <p>이메일: stay@bluestay.kr</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand"><div class="f-logo"><span class="logo-wave">~</span><div class="logo-group"><span class="logo-name">BLUE STAY</span><span class="logo-sub">Haeundae Boutique Hotel</span></div></div><p>부산 해운대의 부티크 오션뷰 호텔.<br>바다와 함께하는 특별한 스테이.</p><div class="f-social"><a href="#">IG</a><a href="#">YT</a><a href="#">BL</a></div></div>
+                <div class="footer-links"><h4>호텔 안내</h4><ul><li><a href="rooms.html">객실 소개</a></li><li><a href="facilities.html">부대시설</a></li><li><a href="gallery.html">갤러리</a></li><li><a href="reservation.html">예약 안내</a></li></ul></div>
+                <div class="footer-contact"><h4>연락처</h4><p>부산광역시 해운대구 해운대해변로 298<br>블루 스테이</p><p class="f-phone">051-888-7777</p><p>체크인 15:00 / 체크아웃 11:00</p></div>
+                <div class="footer-info"><h4>이용 안내</h4><ul><li>체크인: 15:00</li><li>체크아웃: 11:00</li><li>조식: 07:00 ~ 10:00</li><li>루프탑: 17:00 ~ 24:00</li></ul></div>
+            </div>
+            <div class="footer-bottom"><p>&copy; 2026 Blue Stay Haeundae. All rights reserved.</p></div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>갤러리 | 블루 스테이</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo"><span class="logo-wave">~</span><div class="logo-group"><span class="logo-name">BLUE STAY</span><span class="logo-sub">Haeundae Boutique Hotel</span></div></a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">홈</a></li>
+                <li><a href="rooms.html">객실</a></li>
+                <li><a href="facilities.html">부대시설</a></li>
+                <li><a href="gallery.html" class="active">갤러리</a></li>
+                <li><a href="reservation.html">예약</a></li>
+            </ul>
+            <a href="reservation.html" class="btn-nav">예약하기</a>
+            <button class="hamburger" id="hamburger" aria-label="메뉴"><span></span><span></span><span></span></button>
+        </div>
+    </nav>
+
+    <section class="page-hero">
+        <div class="page-hero-ov"></div>
+        <img src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=1600&q=80" alt="갤러리" class="page-hero-bg">
+        <div class="page-hero-txt">
+            <span class="tag light">Gallery</span>
+            <h1>갤러리</h1>
+            <p>블루 스테이의 아름다운 순간들</p>
+        </div>
+    </section>
+
+    <section class="section gallery-page">
+        <div class="container">
+            <div class="gallery-filter">
+                <button class="gf-btn active" data-filter="all">전체</button>
+                <button class="gf-btn" data-filter="room">객실</button>
+                <button class="gf-btn" data-filter="facility">시설</button>
+                <button class="gf-btn" data-filter="view">전망</button>
+                <button class="gf-btn" data-filter="food">다이닝</button>
+            </div>
+            <div class="gallery-masonry">
+                <div class="gm-item tall" data-cat="view">
+                    <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=600&q=80" alt="해운대 바다">
+                    <div class="gm-cap"><span>해운대 오션뷰</span></div>
+                </div>
+                <div class="gm-item" data-cat="room">
+                    <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?w=600&q=80" alt="스탠다드 객실">
+                    <div class="gm-cap"><span>스탠다드 오션뷰</span></div>
+                </div>
+                <div class="gm-item" data-cat="facility">
+                    <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=600&q=80" alt="루프탑">
+                    <div class="gm-cap"><span>루프탑 바 BLUE SUNSET</span></div>
+                </div>
+                <div class="gm-item tall" data-cat="room">
+                    <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=600&q=80" alt="디럭스 객실">
+                    <div class="gm-cap"><span>디럭스 오션뷰</span></div>
+                </div>
+                <div class="gm-item" data-cat="food">
+                    <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=600&q=80" alt="조식">
+                    <div class="gm-cap"><span>오션뷰 조식</span></div>
+                </div>
+                <div class="gm-item" data-cat="view">
+                    <img src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?w=600&q=80" alt="선셋">
+                    <div class="gm-cap"><span>루프탑에서 바라본 선셋</span></div>
+                </div>
+                <div class="gm-item" data-cat="room">
+                    <img src="https://images.unsplash.com/photo-1590490360182-c33d955bc54c?w=600&q=80" alt="스위트">
+                    <div class="gm-cap"><span>블루 스위트</span></div>
+                </div>
+                <div class="gm-item tall" data-cat="facility">
+                    <img src="https://images.unsplash.com/photo-1540497077202-7c8a3999166f?w=600&q=80" alt="피트니스">
+                    <div class="gm-cap"><span>피트니스 센터</span></div>
+                </div>
+                <div class="gm-item" data-cat="view">
+                    <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=600&q=80" alt="호텔 외관">
+                    <div class="gm-cap"><span>호텔 외관</span></div>
+                </div>
+                <div class="gm-item" data-cat="food">
+                    <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=600&q=80" alt="디너">
+                    <div class="gm-cap"><span>루프탑 디너</span></div>
+                </div>
+                <div class="gm-item" data-cat="room">
+                    <img src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=600&q=80" alt="베드룸">
+                    <div class="gm-cap"><span>프리미엄 침구</span></div>
+                </div>
+                <div class="gm-item" data-cat="facility">
+                    <img src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?w=600&q=80" alt="반려동물">
+                    <div class="gm-cap"><span>펫 프렌들리</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta">
+        <div class="cta-overlay"></div>
+        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1600&q=80" alt="바다" class="cta-bg">
+        <div class="cta-content">
+            <h2>사진보다 더 아름다운<br>실제를 경험하세요</h2>
+            <p>블루 스테이가 기다리고 있습니다.</p>
+            <a href="reservation.html" class="btn btn-primary">예약하기</a>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand"><div class="f-logo"><span class="logo-wave">~</span><div class="logo-group"><span class="logo-name">BLUE STAY</span><span class="logo-sub">Haeundae Boutique Hotel</span></div></div><p>부산 해운대의 부티크 오션뷰 호텔.<br>바다와 함께하는 특별한 스테이.</p><div class="f-social"><a href="#">IG</a><a href="#">YT</a><a href="#">BL</a></div></div>
+                <div class="footer-links"><h4>호텔 안내</h4><ul><li><a href="rooms.html">객실 소개</a></li><li><a href="facilities.html">부대시설</a></li><li><a href="gallery.html">갤러리</a></li><li><a href="reservation.html">예약 안내</a></li></ul></div>
+                <div class="footer-contact"><h4>연락처</h4><p>부산광역시 해운대구 해운대해변로 298<br>블루 스테이</p><p class="f-phone">051-888-7777</p><p>체크인 15:00 / 체크아웃 11:00</p></div>
+                <div class="footer-info"><h4>이용 안내</h4><ul><li>체크인: 15:00</li><li>체크아웃: 11:00</li><li>조식: 07:00 ~ 10:00</li><li>루프탑: 17:00 ~ 24:00</li></ul></div>
+            </div>
+            <div class="footer-bottom"><p>&copy; 2026 Blue Stay Haeundae. All rights reserved.</p></div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
